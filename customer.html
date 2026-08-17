@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruang Diskusi - Menu</title>
+<link rel="stylesheet" href="customer.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header>
+  <div><b>☕ Ruang Diskusi</b><small>Menu Digital</small></div>
+  <div class="table">Meja <span id="tableNo">-</span></div>
+</header>
+
+<section class="hero">
+  <h1>Selamat Datang</h1>
+  <p>Pesan langsung dari meja Anda</p>
+</section>
+
+<nav id="categories"></nav>
+<main id="menu"></main>
+
+<button class="floating-cart" id="openCart">🛒 Keranjang <span id="cartCount">0</span></button>
+
+<div class="shade" id="shade"></div>
+<section class="drawer" id="drawer">
+  <div class="drawer-head"><h2>Pesanan</h2><button id="closeCart">✕</button></div>
+  <div id="cartItems"></div>
+  <input id="customerName" placeholder="Nama pelanggan">
+  <textarea id="note" placeholder="Catatan pesanan"></textarea>
+  <div class="summary"><span>Total</span><b id="total">Rp0</b></div>
+  <button class="primary" id="sendOrder">Kirim Pesanan</button>
+  <p id="message"></p>
+</section>
+
+<script src="config.js"></script>
+<script src="customer.js"></script>
+</body>
+</html>

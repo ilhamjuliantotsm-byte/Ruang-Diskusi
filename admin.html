@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruang Diskusi - Kasir</title>
+<link rel="stylesheet" href="admin.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<div id="login" class="login">
+  <div class="box"><h1>☕ Ruang Diskusi</h1><p>Dashboard Kasir</p>
+    <input id="email" type="email" placeholder="Email admin">
+    <input id="password" type="password" placeholder="Password">
+    <button id="loginBtn">Masuk</button>
+    <p id="loginMsg"></p>
+  </div>
+</div>
+
+<div id="app" class="hidden">
+<header><b>Dashboard Kasir</b><button id="logout">Keluar</button></header>
+<section class="stats">
+  <div><small>Pesanan Baru</small><b id="newCount">0</b></div>
+  <div><small>Diproses</small><b id="processCount">0</b></div>
+  <div><small>Selesai Hari Ini</small><b id="doneCount">0</b></div>
+</section>
+<main>
+  <div class="toolbar"><h2>Pesanan</h2><button onclick="loadOrders()">↻ Refresh</button></div>
+  <div id="orders"></div>
+</main>
+</div>
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
